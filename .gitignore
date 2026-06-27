@@ -1,0 +1,10 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Office temp files
+~$*
+
+# Environment / secrets
+.env
+*.pem
